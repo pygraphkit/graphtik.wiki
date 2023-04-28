@@ -7,10 +7,11 @@ TODOs
   - [+] fix: FnOp.compute() should (or should not?) accept Pipeline.compute() args.
   - [+] FEAT: ``compute(solution, recompute_from=["input_1"])``
 - [ ] **+++REFACT: Merge Config+Operation+Authographed to simplify them**
-- [ ] !!BUG: since ``modify("a/b") == "a/b"`` ==> jsonps MUST CEASE TO BE strings!!
+- [ ] !!BUG: since ``modify("/a/b") == "/a/b"`` ==> jsonps MUST CEASE TO BE strings!!
   (or search-n-replace all comparisons outside of the graph with ``get_jsonp(dep1) == get_jsonp(dep2)``).
   It's not such a big issue bc few comparisons of dependencies happen before entering the graph
-  (where in there they are properly splitted).
+  (where in there they are properly splitted), and any important comparisons outside, 
+  such as aliases vs existing outputs, they work ok bc usually ALL ``/such/deps`` are indeed jsonps.
 
 Configs
 =======
