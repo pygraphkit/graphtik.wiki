@@ -6,6 +6,7 @@ TODOs
 
   - [+] fix: FnOp.compute() should (or should not?) accept Pipeline.compute() args.
   - [+] FEAT: ``compute(solution, recompute_from=["input_1"])``
+- [ ] ++FEAT/BREAK: Python3.6-->3.8 for walrus operator, positional-only parameters f-string=, .
 - [ ] **+++REFACT: Merge Config+Operation+Authographed to simplify them**
 - [ ] !!BUG: since ``modify("/a/b") == "/a/b"`` ==> jsonps MUST CEASE TO BE strings!!
   (or search-n-replace all comparisons outside of the graph with ``get_jsonp(dep1) == get_jsonp(dep2)``).
