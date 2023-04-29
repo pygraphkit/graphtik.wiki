@@ -38,6 +38,7 @@ Compose
 - [+] refact: rename modifier sfx --> token
 - [+] refact: introduce diacritic for sfx ``$`` (vs ``sfx()``).
 - [ ] refact: change (or separate) jsonp diacritic (from accessor) to ``/`` (``@``)?
+- [ ] ++refact: simplify tokens simply as dolar-words
 - [?] REFACT: separate op-decorator from factory (to facilitate defining conveyor operations).
 - [?] `cwd()` modifier:
   Isn't already working with relative jsonps?
