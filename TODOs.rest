@@ -13,6 +13,9 @@ TODOs
   It's not such a big issue bc few comparisons of dependencies happen before entering the graph
   (where in there they are properly splitted), and any important comparisons outside, 
   such as aliases vs existing outputs, they work ok bc usually ALL ``/such/deps`` are indeed jsonps.
+- [ ] BUG(JSONPOINTER): ``json_pointer([]) == json_pointer([""]) == json_pointer("") == "" # root`` while ``jsonpath("") == [] # cwd`` and ``jsonpath("/") == [""]``;
+  PROBLEMATIC is that ``json_pointer("")`` accepts strings (must turn it into vararg), while it should return ``json_pointer([]) == "", json_pointer([""]) == "/"``.
+
 
 Configs
 =======
