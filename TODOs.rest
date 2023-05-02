@@ -6,6 +6,7 @@ TODOs
 
   - [+] fix: FnOp.compute() should (or should not?) accept Pipeline.compute() args.
   - [+] FEAT: ``compute(solution, recompute_from=["input_1"])``
+- [ ]  use *setuptools-scm*, replace ``__init__.py:__version__`` with own template.
 - [ ] ++FEAT/BREAK: Python3.6-->3.8 for walrus operator, positional-only parameters f-string=, .
 - [ ] **+++REFACT: Merge Config+Operation+Authographed to simplify them**
 - [ ] !!BUG: since ``modify("/a/b") == "/a/b"`` ==> jsonps MUST CEASE TO BE strings!!
@@ -42,7 +43,17 @@ Compose
 - [+] refact: rename modifier sfx --> token
 - [+] refact: introduce diacritic for sfx ``$`` (vs ``sfx()``).
 - [ ] refact: change (or separate) jsonp diacritic (from accessor) to ``/`` (``@``)?
-- [ ] ++refact: simplify tokens simply as dolar-words
+- [+] ++refact: simplify tokens simply as dolar-words
+- [ ] fix(modif): add ``?`` diacritic to varargs;  varargs are NOT obligatory optionals (its app's decision).
+- [ ] FEAT/BREAK: replace MODID with DIACRITICS in ``str()``:
+
+  ```txt
+  arg or kw:    [?] dep [> keyword]  [$ token [...]]
+  vararg:       (*|+) dep  [$ token [...]]
+  implicit:     [?]^ dep
+  token:        [?]$ token
+  ```
+
 - [?] REFACT: separate op-decorator from factory (to facilitate defining conveyor operations).
 - [?] `cwd()` modifier:
   Isn't already working with relative jsonps?
@@ -50,7 +61,10 @@ Compose
   - `implicit` with only the 2nd arg should work on cwd, no?
 
 - [ ] feat: :func:`.get_accessor()` should return a partial on the dependency.
-- [ ] feat: :term:`alias` should accept ``dict[str, list]`` and ``list[tuple[str, list]]``.
+- [-] feat: :term:`alias` should accept ``dict[str, list]`` and ``list[tuple[str, list]]``.
+
+  - REJECTED: prefer diacritics on provides
+
 - [ ] ++FEAT: Teach pipelines how to accept positional arguments with a tuple with their names
 - [ ] ++FEAT: +1 merge method for pipelines: nest=False: treat Pipelines as Operations
   (need pipeline feat for positional-args, above).
