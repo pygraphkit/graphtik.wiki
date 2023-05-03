@@ -46,7 +46,8 @@ Compose
   - [ ] NO, simply disallow non-jsonp deps with ``/``.  
 - [+] ++refact: simplify tokens simply as dolar-words
 - [ ] fix(modif): add ``?`` diacritic to varargs;  varargs are NOT obligatory optionals (its app's decision).
-- [ ] FEAT/BREAK: replace MODID with DIACRITICS in ``str()``:
+- [ ] REFACT: construct deps also with DIACRITICS (vs ``modify()``) and update ``repr()`
+  (keep str as is: stripped dep)):
 
   ```txt
   arg or kw:    [?] dep [> keyword]  [$ token [...]]
