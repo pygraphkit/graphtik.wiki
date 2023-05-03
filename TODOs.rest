@@ -43,6 +43,7 @@ Compose
 - [+] refact: rename modifier sfx --> token
 - [+] refact: introduce diacritic for sfx ``$`` (vs ``sfx()``).
 - [ ] refact: change (or separate) jsonp diacritic (from accessor) to ``/`` (``@``)?
+  - [ ] NO, simply disallow non-jsonp deps with ``/``.  
 - [+] ++refact: simplify tokens simply as dolar-words
 - [ ] fix(modif): add ``?`` diacritic to varargs;  varargs are NOT obligatory optionals (its app's decision).
 - [ ] FEAT/BREAK: replace MODID with DIACRITICS in ``str()``:
